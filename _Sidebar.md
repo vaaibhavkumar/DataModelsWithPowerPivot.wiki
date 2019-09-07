@@ -1,1 +1,1 @@
-Not even sure what the hell is a sidebar 
+The content I will put will be in my words and will reflect my understanding.  Do not judge the book based on my writeups. The book is awesome!  
