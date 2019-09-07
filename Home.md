@@ -1,6 +1,5 @@
 Welcome to the DataModelsWithPowerPivot wiki!
 The order in which I plan to read the book is same in which the Chapters have been sequenced in the Book. 
-However the content I will put will be in my words and will reflect my understanding. 
 1. Introduction to PowerPivot
 2. Unique features of PowerPivot
 3. Intro to DAX
