@@ -1,0 +1,1 @@
+Not even sure what the hell is a sidebar 
