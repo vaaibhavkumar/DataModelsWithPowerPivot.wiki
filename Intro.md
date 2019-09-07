@@ -5,8 +5,9 @@ Important differences from excel
 4. Next important step was taken in Excel 2013- PowerPivot gets added in excel as a standard addon :) 
 5. Now if you want, you can create light weight BI solutions  (I know subjective term, typically till data of 2-3 GB, excel can be relied personal experience). To get information on basics of the data modeling  etc, read the book for which I am taking my personal notes here.
 
+**companion material**
 The companion material can be found here  http://go.microsoft.com/FWLink/?Linkid=279953
- 
+Also get the  AdventureWorksDW . version? get whatever you can get fast 
 
 
 Q. Why did I compare the Excel and PowerPivot model. 
